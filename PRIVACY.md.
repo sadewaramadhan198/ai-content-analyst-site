@@ -1,0 +1,61 @@
+Privacy Policy
+
+AI Content Analyst
+
+Last updated: December 26, 2026
+
+1. Introduction
+
+AI Content Analyst is a prototype project designed to analyze social media content performance and generate insights.
+
+2. Information We Process
+
+The current prototype may process:
+
+- Social media platform names.
+- Video titles and upload dates.
+- Performance metrics such as views, likes, comments, saves, and shares.
+- Comments voluntarily entered by the user.
+
+The prototype does not currently connect to TikTok or Instagram accounts through their APIs.
+
+3. How Information Is Used
+
+Information is used solely to:
+
+- Analyze content performance.
+- Track performance changes.
+- Generate reports and recommendations.
+
+4. Data Storage
+
+Data may be stored locally in an SQLite database and synchronized to a Google Sheets document controlled by the project owner.
+
+5. Third-Party Services
+
+The project uses:
+
+- GitHub to host project information and policy documents.
+- Google Sheets to store synchronized project data.
+
+These services have their own privacy policies and terms.
+
+6. Data Sharing
+
+The project does not intentionally sell or share user data with advertisers.
+
+7. Data Security
+
+Reasonable measures are used to protect stored information. However, no storage or transmission method can guarantee absolute security.
+
+8. Data Retention
+
+Information is retained only as long as necessary for the project's analysis and development.
+
+9. Policy Changes
+
+This policy may be updated as the project develops, particularly if official social media API integrations are introduced.
+
+10. Contact
+
+For questions about this policy, contact the project owner through the GitHub repository.
